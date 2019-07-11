@@ -11,6 +11,7 @@ Here you can find general information about the project:
 As well, as more specific details regarding the project development:
 
 * [Data]()
+* [Model setup]()
 * [Analysis]()
 * [Results]()
 
