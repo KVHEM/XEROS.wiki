@@ -13,3 +13,5 @@ As well, as more specific details regarding the project development:
 * [Data]()
 * [Analysis]()
 * [Results]()
+
+Our aim is to provide a fully open and reproducible project from its beginning to its end.
