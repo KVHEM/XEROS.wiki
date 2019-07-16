@@ -1,15 +1,15 @@
-
-AghaKouchak, A., Cheng, L., Mazdiyasni, O., Farahmand, A. (2014) Global warming and changes
-* in risk of concurrent climate extremes: Insights from the 2014 California drought. Geophysical
-* Research Letters, 41(24), 8847–8852.
-Baek, S. H., Smerdon, J. E., Coats, S., et al. (2017) Precipitation, temperature, and teleconnection
-signals across the combined North American, Monsoon Asia, and Old World Drought Atlases.
-Journal of Climate, 30(18), 7141–7155.
-Bagley, J. E., Desai, A. R., Harding, K. J., Snyder, P. K., Foley, J. A. (2014) Drought and Deforestation: Has Land Cover Change Influenced Recent Precipitation Extremes in the Amazon?
-Journal of Climate, 27(1), 345–361.
-Booker, D., Woods, R. (2014) Comparing and combining physically-based and empirically-based
-approaches for estimating the hydrology of ungauged catchments. Journal of Hydrology, 508,
-227–239.
+AghaKouchak, A., Cheng, L., Mazdiyasni, O., Farahmand, A. (2014) Global warming and changes<br/>
+   in risk of concurrent climate extremes: Insights from the 2014 California drought. _Geophysical<br/>_
+   _Research Letters_, 41(24), 8847–8852.<br/>
+Baek, S. H., Smerdon, J. E., Coats, S., et al. (2017) Precipitation, temperature, and teleconnection<br/>
+signals across the combined North American, Monsoon Asia, and Old World Drought Atlases.<br/>
+   _Journal of Climate_, 30(18), 7141–7155.<br/>
+Bagley, J. E., Desai, A. R., Harding, K. J., Snyder, P. K., Foley, J. A. (2014) Drought and Defor-<br/>
+  estation: Has Land Cover Change Influenced Recent Precipitation Extremes in the Amazon?<br/>
+  _Journal of Climate_, 27(1), 345–361.<br/>
+Booker, D., Woods, R. (2014) Comparing and combining physically-based and empirically-based<br/>
+  approaches for estimating the hydrology of ungauged catchments. _Journal of Hydrology_, 508,<br/>
+  227–239.<br/>
 Breiman, L. (2001) Random forests. Machine learning, 45(1), 5–32.
 Brodie, F. J. (1894) The great drought of 1893, and its attendant meteorological phenomena.
 Quarterly Journal of the Royal Meteorological Society, 20(89), 1–30.
