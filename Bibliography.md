@@ -138,9 +138,9 @@ Thober, S., Kumar, R., Wanders, N., et al. (2017) Multi-model ensemble projectio
    _Letters_, 1–22.<br/>
 UN (2018) Drought and conflict leave millions more hungry in 2017 -– UN-backed report UN<br/>
    official, https://news.un.org/en/story/2018/03/1005621. (last access: 24 March 2018).<br/>
-UNEP (2003) Impacts of summer 2003 heat wave in Europe, https://www.unisdr.org/files/1145_ewheatwave.en.pdf.<br/>
+UNEP (2003) Impacts of summer 2003 heat wave in Europe,    https://www.unisdr.org/files/1145_ewheatwave.en.pdf.<br/>
    (last access: 24 March 2018).<br/>
-van Beek, L. P. H., Wada, Y., Bierkens, M. F. P. (2011) Global monthly water stress: 1. Water    balance<br/>
+van Beek, L. P. H., Wada, Y., Bierkens, M. F. P. (2011) Global monthly water stress: 1. Water balance<br/>
    and water availability. _Water Resources Research_, 47(7).<br/>
 van der Velde, M., Tubiello, F. N., Vrieling, A., Bouraoui, F. (2012) Impacts of extreme weather<br/>
    on wheat and maize in France: evaluating regional crop simulations against observed data.<br/>
