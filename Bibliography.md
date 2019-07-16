@@ -1,7 +1,7 @@
 
 AghaKouchak, A., Cheng, L., Mazdiyasni, O., Farahmand, A. (2014) Global warming and changes
-in risk of concurrent climate extremes: Insights from the 2014 California drought. Geophysical
-Research Letters, 41(24), 8847–8852.
+ in risk of concurrent climate extremes: Insights from the 2014 California drought. Geophysical
+ Research Letters, 41(24), 8847–8852.
 Baek, S. H., Smerdon, J. E., Coats, S., et al. (2017) Precipitation, temperature, and teleconnection
 signals across the combined North American, Monsoon Asia, and Old World Drought Atlases.
 Journal of Climate, 30(18), 7141–7155.
