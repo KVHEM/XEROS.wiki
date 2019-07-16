@@ -27,7 +27,8 @@ Di Prinzio, M., Castellarin, A., Toth, E. (2011) Data-driven catchment classific
    to the pub problem. _Hydrology and Earth System Sciences_, 15(6), 1921.<br/>
 Drobyshev, I., Bergeron, Y., De Vernal, A., et al. (2016) Atlantic SSTs control regime shifts in forest<br/>
    fire activity of Northern Scandinavia. _Scientific Reports_, 6, 22532.<br/>
-EEA (2018) Economic losses from climate-related extremes,<br/>    https://www.eea.europa.eu/dsresolveuid/92dcd5aa70764b63b092ee9ee5777fbb. (last access: 24 March 2018).<br/>
+EEA (2018) Economic losses from climate-related extremes,       https://www.eea.europa.eu/dsresolveuid/92dcd5aa70764b63b092ee9ee5777fbb.<br/>
+   (last access: 24 March 2018).<br/>
 Emile-Geay, J., McKay, N. P., Kaufman, D. S., et al. (2017) A global multiproxy database for tem-<br/>    perature reconstructions of the Common Era. _Scientific data_, 4, 170088.<br/>
 Fink, A. H., Brücher, T., Krüger, A., et al. (2004) The 2003 European summer heatwaves and<br/>
    drought–synoptic diagnosis and impacts. _Weather_, 59(8), 209–216.<br/>
@@ -73,7 +74,7 @@ Liang, X., Lettenmaier, D. P., Wood, E. F., Burges, S. J. (1994) A Simple Hydrol
    Model Of Land-Surface Water And Energy Fluxes For General-Circulation Models. _Journal of<br/>_
    _Geophysical Research_, 99(D7), 14415–14428.<br/>
 Ljungqvist, F. C., Krusic, P. J., Sundqvist, H. S., et al. (2016a) Northern Hemisphere hydroclimate<br/>
-variability over the past twelve centuries. _Nature_, 532(7597), 94–98.<br/>
+   variability over the past twelve centuries. _Nature_, 532(7597), 94–98.<br/>
 Ljungqvist, F. C., Krusic, P. J., Sundqvist, H. S., et al. (2016b) Northern Hemisphere hydroclimate<br/>
    variability over the past twelve centuries. _Nature_, 532(7597), 94–98.<br/>
 Luterbacher, J., Dietrich, D., Xoplaki, E., Grosjean, M., Wanner, H. (2004) European Seasonal and<br/>
@@ -137,7 +138,8 @@ Thober, S., Kumar, R., Wanders, N., et al. (2017) Multi-model ensemble projectio
    _Letters_, 1–22.<br/>
 UN (2018) Drought and conflict leave millions more hungry in 2017 -– UN-backed report UN<br/>
    official, https://news.un.org/en/story/2018/03/1005621. (last access: 24 March 2018).<br/>
-UNEP (2003) Impacts of summer 2003 heat wave in Europe, https://www.unisdr.org/files/1145_ewheatwave.en.pdf.<br/>    (last access: 24 March 2018).<br/>
+UNEP (2003) Impacts of summer 2003 heat wave in Europe, https://www.unisdr.org/files/1145_ewheatwave.en.pdf.<br/>
+   (last access: 24 March 2018).<br/>
 van Beek, L. P. H., Wada, Y., Bierkens, M. F. P. (2011) Global monthly water stress: 1. Water    balance<br/>
    and water availability. _Water Resources Research_, 47(7).<br/>
 van der Velde, M., Tubiello, F. N., Vrieling, A., Bouraoui, F. (2012) Impacts of extreme weather<br/>
