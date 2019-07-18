@@ -12,7 +12,7 @@ Shiny scripts for the dataset validation.
 
 [Bias detection:](https://github.com/KVHEM/XEROS/tree/master/data_bias)
 
-The _Validation_ step indicated serious bias in Pauling dataset, before 1900, in terms of variance non-stationarities. Further analysis of the bias can be found here. 
+The _Validation_ step indicated serious bias in Pauling dataset before 1900, in terms of variance non-stationarities. Further analysis of the bias can be found here. 
  
 ## Bias correction
 
