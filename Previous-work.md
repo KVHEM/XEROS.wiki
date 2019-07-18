@@ -29,7 +29,7 @@ Moreover, the processes governing the development of various large scale drought
 
 Linking drought characteristics to large scale climatic patterns will allow us to understand how the potential large scale patterns are changing over time. Special focus will be given to North Atlantic Oscillation (NAO), as it has been suggested as a possible explanation for the development of droughts over Europe (Hurrell and Van Loon, 1997; **Markonis et al., 2018a**), especially in the western part of the continent over summer (Folland et al., 2009). This has also been identified in other palaeoclimatic studies over central and northern Europe (Drobyshev et al., 2016; Seftigenet al., 2015) and observational records (Kingston et al., 2015). Other circulation modes shown to affect to some extent Europe’s hydroclimate and will be also investigated including Arctic Oscillation, the Scandinavian and Eastern Atlantic/Western Russia patterns (Parry et al., 2012; Kingstonet al., 2015; Steirou et al., 2017).
 
-_**References shown in bold**(in this section) refer to the own work of the (Co-)Applicants and ApplicationPartners of this research proposal._ 
+_**References shown in bold**(in this section) refer to the own work of the project team members and external collaborators of this research project._ 
 
 # Project-related publications<br/>
 UFZ:<br/>
