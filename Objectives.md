@@ -3,7 +3,7 @@ The project objectives are separated into three explicit parts, moving from past
 
 **1. Multimodel reconstruction of hydroclimatic variables for the last 500 years across Europe**<br/>
 
- (a) _Historical reconstruction of climate forcing data to allow hydrologic simulations at finer spatial and temporal      resolution._<br/>
+ (a) _Historical reconstruction of climate forcing data to allow hydrologic simulations at finer spatial and temporal  resolution._<br/>
 
  (b) _Multi-model hydrologic simulations of key hydrologic variables._<br/>
 
@@ -15,4 +15,4 @@ The project objectives are separated into three explicit parts, moving from past
 
 **3. Enhanced reliability of future hydroclimatic projections across Europe**<br/>
 
- (a) _Constraining the (future) climate model simulations by the available (past) observation-based reconstructed      hydroclimatic variables_
+ (a) _Constraining the (future) climate model simulations by the available (past) observation-based reconstructed  hydroclimatic variables_
