@@ -1,6 +1,6 @@
 The project implementation can be divided in certain groups and subgroups of actions. Each one contains some of the scripts in this git repository. 
 
-# Input data management
+## Input data management
 
 [Download data:](https://github.com/KVHEM/XEROS/tree/master/data_prep)
 
@@ -14,6 +14,6 @@ Shiny scripts for the dataset validation.
 
 The _Validation_ step indicated serious bias in Pauling dataset, before 1900, in terms of variance non-stationarities. Further analysis of the bias can be found here. 
  
-##Bias correction
+## Bias correction
 
 
