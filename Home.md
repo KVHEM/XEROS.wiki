@@ -6,7 +6,8 @@ Here you can find general information about the project:
 2. [Bibliography](https://github.com/KVHEM/XEROS/wiki/Bibliography)
 3. [Previous work](https://github.com/KVHEM/XEROS/wiki/Previous-work)
 4. [Objectives](https://github.com/KVHEM/XEROS/wiki/Objectives)
-5. [Members](https://github.com/KVHEM/XEROS/wiki/Members)
+5. [Work packages]()
+6. [Members](https://github.com/KVHEM/XEROS/wiki/Members)
 
 As well, as more specific details regarding the project development:
 
