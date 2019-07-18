@@ -4,7 +4,7 @@ The project implementation can be divided in certain groups and subgroups of act
 
 [Download data:](https://github.com/KVHEM/XEROS/tree/master/data_prep)
 
-These scripts download and transform data to tidy format, saving them as `.rds` files that can be found [here]().
+These scripts download and transform data to tidy format. They save them as `.rds` files that can be found [here]().
 
 [Validation:](https://github.com/KVHEM/XEROS/tree/master/data_valid)
 
@@ -12,7 +12,7 @@ Shiny scripts for the dataset validation.
 
 [Bias detection:](https://github.com/KVHEM/XEROS/tree/master/data_bias)
 
-The _Validation_ step indicated serious bias in Pauling dataset before 1900, in terms of variance non-stationarities. Further analysis of the bias can be found here. 
+The _Validation_ step indicated substantial variance non-stationarities in Pauling dataset before 1900. Here we further analyze this bias. 
  
 ## Bias correction
 
