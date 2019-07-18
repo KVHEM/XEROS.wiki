@@ -11,9 +11,10 @@ Here you can find general information about the project:
 
 As well, as more specific details regarding the project development:
 
+* [Workflow](https://github.com/KVHEM/XEROS/wiki/Workflow)
 * [Data]()
 * [Model setup]()
 * [Analysis]()
 * [Results]()
 
-Our aim is to provide a fully open and reproducible project from its beginning to its end.
+Our aim is to provide a fully open and reproducible project from its beginning to its end. 
