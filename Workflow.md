@@ -1,6 +1,6 @@
 The project implementation can be divided in certain groups and subgroups of actions. Each one contains some of the scripts in this git repository. 
 
-##Input data management
+# Input data management
 
 [Download data:](https://github.com/KVHEM/XEROS/tree/master/data_prep)
 
