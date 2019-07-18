@@ -1,6 +1,6 @@
 **UFZ:**<br/>
 * Dr. Oldrich Rakovec: Scientist at UFZ, fix-term contract, currently till Feb. 2020.<br/>
-* Dr. Rohini Kumar: Senior scientist at UFZ, fix-term contract, currently till Aug. 2020.16<br/>
+* Dr. Rohini Kumar: Senior scientist at UFZ, fix-term contract, currently till Aug. 2020.<br/>
 * Dr. Stephan Thober: Scientist at UFZ, fix-term contract, currently till Feb. 2019.<br/>
 * Dr. Luis Samaniego: Senior Scientist and Deputy Head of the Computational Hydrosystemdepartment at UFZ, permanent position.<br/>
 
