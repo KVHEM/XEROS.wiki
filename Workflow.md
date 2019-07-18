@@ -4,7 +4,7 @@ The project implementation can be divided in certain groups and subgroups of act
 
 [Download data:](https://github.com/KVHEM/XEROS/tree/master/data_prep)
 
-These scripts download and transform data to tidy format, saving them as .rds files that can be found [here]().
+These scripts download and transform data to tidy format, saving them as `.rds` files that can be found [here]().
 
 [Validation:](https://github.com/KVHEM/XEROS/tree/master/data_valid)
 
