@@ -2,6 +2,12 @@ In XEROS, we use both observational (Table 1) and palaeoclimatic datasets (Table
 
 **Table 1:** Summary of observational data used in the project. Record length are in years and time step (dt) is in days. T: temperature, P: precipitation <br/>
 
+| Study                     | Loc.   | Var        | Length  | dt     | Comments                                     |
+|---------------------------|--------|------------|---------|------- |----------------------------------------------|
+| CRU TS 4.01               | Europe | P, T       | 114     | 0.083  | gridded 0.5                                  |
+| GHNC                      | Europe | P          | 70      | 0.083  | 49 single records                            |
+| GHNC                      | Europe | P          | 130     | 0.002  | 62 single records                            |
+
 **Table 2:** Summary of palaeoclimatic data used in the project. Record length and time step (dt) are in years. T: temperature, P: precipitation, MD: multidecadal (at least two per century), effP: effective P.<br/>
 
 | Study                     | Loc.   | Var        | Length  | dt   | Comments                                      |
