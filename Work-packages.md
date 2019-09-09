@@ -36,7 +36,7 @@ To overcome this setback, we will compare the Spatio-temporal patterns using dat
 
 Simple linear correlation-based methods are not sufficient for determination of the effect of preconditions and atmospheric circulation to drought, due to their restrictions by using are presentative point-derived NAO index (Kingston et al., 2015). Hence, non-linear method sare more appropriate, namelyConvergent Cross-Mapping (CCMto provide some insight for links between drought, regional temperature and reconstructed circulation indices. CCM is a statistical test used to estimate the strength of causality between two time series. It was developed by Sugihara et al. (2012) to investigate causality in complex ecosystems and more specifically to assess the effect of climatic parameters to the sardine-anchovy populations in the Eastern Pacific.  Since then it has been used to address numerous non-linear causality problems, including a few in climate science, such as the causality strength between temperature-CO2 (Van Nes et al., 2015). Strengths of this method include successfully discriminating causality from correlation, demonstrating the ability to resolve causal networks from their dynamical behaviour and providing accurate estimates of their structure. On the other hand this method shows poor results in pure stochastic processes and this should be considered as one of its main disadvantages. 
 
-WP-3: Enhancing the reliability of future hydro-climatic projections 
+### WP-3: Enhancing the reliability of future hydro-climatic projections 
 
 *To be led by the UFZ team* 
 
