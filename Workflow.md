@@ -1,4 +1,4 @@
-The project implementation can be divided in certain groups and subgroups of actions. Each one contains some of the scripts in this git repository. 
+The project implementation can be divided in certain groups and subgroups of actions. Each one contains some of the scripts in this git repository. The first time you will run the code you should start with the `create_dirs.R`, which will build all the directories not included in this repository. Then you can follow the workflow as presented below.
 
 ## Input data management
 
