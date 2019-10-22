@@ -2,7 +2,7 @@ The project implementation can be divided in certain groups and subgroups of act
 
 ## Input data management
 
-[Download data:](https://github.com/KVHEM/XEROS/tree/master/data_prep)
+[Download data:](https://github.com/KVHEM/XEROS/tree/master/code/database/data_prep)
 
 These scripts download and transform data to tidy format. They are saved as `.rds` files that can be found [here]().
 
